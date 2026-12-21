@@ -33,6 +33,31 @@ func TestFixedHostQEMUWakeProxyIdle(t *testing.T) {
 	}
 
 	dataDir := t.TempDir()
+	// t.TempDir is removed at test cleanup, which would destroy the guest
+	// serial and QEMU stderr logs before a failed live run can be read.
+	// Copy them into the receipt dir first (cleanups run LIFO: the
+	// activator stop below runs before this copy, so logs are complete).
+	if dir := os.Getenv("SUFUREE_QUAL_RECEIPT_DIR"); dir != "" {
+		t.Cleanup(func() {
+			entries, err := os.ReadDir(filepath.Join(dataDir, "logs"))
+			if err != nil {
+				return
+			}
+			dst := filepath.Join(dir, "guest-logs")
+			if os.MkdirAll(dst, 0o755) != nil {
+				return
+			}
+			for _, e := range entries {
+				if e.IsDir() {
+					continue
+				}
+				b, err := os.ReadFile(filepath.Join(dataDir, "logs", e.Name()))
+				if err == nil {
+					_ = os.WriteFile(filepath.Join(dst, e.Name()), b, 0o644)
+				}
+			}
+		})
+	}
 	// Isolate Ops volume names from the operator's default $HOME/.ops store.
 	t.Setenv("HOME", dataDir)
 	j, err := journal.Open(filepath.Join(dataDir, "journal"))
