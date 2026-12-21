@@ -10,7 +10,7 @@ acceptance record, not a cloud deployment, and not RFC-0002.
 
 | Area | Code | Still open for qualification |
 | --- | --- | --- |
-| Host agent | `sufuree host`: Unix sockets, journaled generations, QEMU/KVM guests, idle/scheduled wake; live QEMU pin schema + opt-in qual (`qemupin`, `TestFixedHostQEMUWakeProxyIdle`) | Multi-host enrollment, provider fence, measured wake on digest-pinned image |
+| Host agent | `sufuree host`: Unix sockets, journaled generations, QEMU/KVM guests, idle/scheduled wake; live QEMU pin schema + opt-in qual (`qemupin`, `TestFixedHostQEMUWakeProxyIdle`) | Multi-host enrollment, provider fence, guest TLS, host AMI matrix (wake on digest-pinned image measured 2026-12-21) |
 | Resources + store | Declarative App/Pool, operations, placements, hosts, claims in bbolt (`NoSync=false`), CAS on `resource_version`, Export/Import archive | Encrypted backup, crash tests on target FS |
 | Raft (one voter) | `internal/raftnode` on **`github.com/sufuree/raft`** (driver + WAL + mTLS transport) + `internal/controlraft.Journal`: with `--raft-*`, every control `Update` proposes `restore_store` and the FSM `Import` is the only write to `control.db`; restart restores the FSM from the WAL snapshot + committed log replay. Library choice: [ADR-0002](../adr/0002-control-plane-sufuree-raft.md) (supersedes ADR-0001) | Three voters, membership changes, combined edge unikernel footprint; typed per-op log entries (today one archive command per mutation); re-pin to a tagged library release |
 | Executor | Memory + `executor.Gated` growth grant/ledger; `ec2exec` RunInstances/Terminate/Describe/Fence with ClientToken (live AWS opt-in via `--executor ec2`) | Pulumi/Lambda worker custody, live EC2 receipts, volume effects |
@@ -34,6 +34,9 @@ Local (no-AWS) slices: Raft/bootscope
 (`TestLocalZeroOneZeroWithGrant`), and fixed-host guest wake/proxy/idle
 ([rfc-0001-fixed-host.md](../qualification/rfc-0001-fixed-host.md)). Cloud path
 checklist: [rfc-0001-cloud-path.md](../qualification/rfc-0001-cloud-path.md).
-Live QEMU receipt (KVM host + digest-pinned image) and live EC2 0↔1 /
-two-host drain remain open (spend/image auth). Pin/harness:
+Live QEMU wake/proxy/idle/rewake on a KVM host with a digest-pinned image
+is **qualified** ([receipt](../qualification/receipts/fixed-host-qemu-wake-proxy-idle.json),
+2026-12-21, `c5.metal` Ubuntu 24.04, QEMU 8.2.2 + KVM); F05's guest TLS and
+host matrix remain. Live EC2 0↔1 / two-host drain remain open
+(spend/image auth). Pin/harness:
 [rfc-0001-qemu-pin.md](../qualification/rfc-0001-qemu-pin.md).

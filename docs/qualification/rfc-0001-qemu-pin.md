@@ -54,8 +54,35 @@ then runs edge → `guest.QEMU` wake → proxy → idle → rewake.
 
 Both record `aws_spend: false`, `launcher: guest.QEMU`, versions + digest + wake_ms.
 
+## First green receipt (2026-12-21)
+
+[`receipts/fixed-host-qemu-wake-proxy-idle.json`](receipts/fixed-host-qemu-wake-proxy-idle.json):
+`TestFixedHostQEMUWakeProxyIdle` PASS on a real KVM host — EC2 `c5.metal`,
+**Ubuntu 24.04** (`ami-0bbc6941178e9f0a9`, us-west-1), QEMU 8.2.2
+(Debian/Ubuntu build), Ops 0.1.47, `/dev/kvm` + `accel=kvm`. Wake 1614 ms
+(gen 1), idle stop, rewake 1278 ms (gen 2); journal generation advanced.
+Image built on the host from `internal/qual/httpguest` via
+`ops build … -t onprem --type raw`; the repo pin records that run's digest.
+
+### Host requirements learned the hard way
+
+- **The distro QEMU must include SLIRP (`-netdev user`).** AL2023 / RHEL 9+
+  `qemu-kvm` ships **without** user-mode networking: QEMU exits instantly
+  with `Parameter 'type' does not accept value 'user'`, which the activator
+  surfaces as "generation N exited before ready" → edge 503. Use Ubuntu
+  `qemu-system-x86` (or any build with slirp). Check with
+  `qemu-system-x86_64 -netdev help` before a run.
+- Nested KVM is unavailable on standard Nitro instances; bare metal
+  (`c5.metal`) is required for cloud KVM hosts.
+- **Ops image builds are not byte-reproducible** (digest differs per
+  build). The qualification script re-pins `image.sha256` to the freshly
+  built digest before running; a reproducible image build is still open.
+- Guest serial + QEMU stderr logs survive the test in
+  `$SUFUREE_QUAL_RECEIPT_DIR/guest-logs/` (the test's DataDir is a
+  `t.TempDir` and would otherwise be deleted at cleanup).
+
 ## Still open after a green receipt
 
-- Measured wake/rewake budgets for the pinned image
-- Host AMI / nested-virt matrix when the host itself is a cloud VM
-- Replacing empty `image.sha256` with the production digest in the repo pin
+- Reproducible image build so the repo pin verifies a fresh build unchanged
+- F05 remainder: guest TLS and the host AMI / nested-virt matrix
+- Wake/rewake budgets across hosts (first measurement: 1614 / 1278 ms)

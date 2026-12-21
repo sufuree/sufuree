@@ -1,0 +1,18 @@
+{
+  "arch": "x86_64",
+  "aws_spend": false,
+  "image_path": "/root/.ops/images/sufuree-qual-guest",
+  "image_sha256": "8c9e20534293178b221bad4d096e8bc0b73a354323d016b54b7a6b17145d2c52",
+  "kvm": true,
+  "launcher": "guest.QEMU",
+  "ops_version": "Ops version: 0.1.47",
+  "pin_sha256_set": true,
+  "qemu_version": "QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)",
+  "qualified_at": "2026-12-21T20:31:05Z",
+  "rewake_gen": 2,
+  "rewake_ms": 1278,
+  "runtime": "nanos",
+  "scenario": "fixed-host-qemu-wake-proxy-idle",
+  "wake_gen": 1,
+  "wake_ms": 1614
+}
