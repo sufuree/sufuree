@@ -1,0 +1,15 @@
+[
+  {
+    "id": "eni-0d6711bdad29cc63d",
+    "type": "interface",
+    "description": "",
+    "status": "in-use",
+    "requester": null,
+    "instance": "i-064bb96ddd3eed348",
+    "az": "us-west-1a",
+    "public": "54.176.69.17",
+    "addresses": [
+      "54.176.69.17"
+    ]
+  }
+]

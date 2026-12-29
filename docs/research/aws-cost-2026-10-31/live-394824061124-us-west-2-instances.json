@@ -1,0 +1,158 @@
+[
+  {
+    "id": "i-0689c545ae2afd7f7",
+    "type": "t4g.large",
+    "state": "running",
+    "launch": "2026-09-11T05:49:21+00:00",
+    "tags": [
+      {
+        "Key": "ManagedBy",
+        "Value": "chief-operator-manual"
+      },
+      {
+        "Key": "Project",
+        "Value": "ajent-social-ci"
+      },
+      {
+        "Key": "Name",
+        "Value": "ajent-social-ci-arm64-1"
+      },
+      {
+        "Key": "Environment",
+        "Value": "ci"
+      }
+    ],
+    "volumes": [
+      "vol-0539288281a5ff4a4"
+    ]
+  },
+  {
+    "id": "i-0ca3433e6ceda0b2e",
+    "type": "t3.large",
+    "state": "running",
+    "launch": "2026-09-12T03:01:40+00:00",
+    "tags": [
+      {
+        "Key": "Name",
+        "Value": "ajent-social-ci-x64-1"
+      },
+      {
+        "Key": "Environment",
+        "Value": "ci"
+      },
+      {
+        "Key": "Project",
+        "Value": "ajent-social-ci"
+      },
+      {
+        "Key": "ManagedBy",
+        "Value": "chief-operator-manual"
+      }
+    ],
+    "volumes": [
+      "vol-095f53ce80bac05a6"
+    ]
+  },
+  {
+    "id": "i-04478b25390caa7ca",
+    "type": "t4g.small",
+    "state": "running",
+    "launch": "2026-09-23T03:41:27+00:00",
+    "tags": [
+      {
+        "Key": "aws:cloudformation:logical-id",
+        "Value": "Instance"
+      },
+      {
+        "Key": "aws:cloudformation:stack-id",
+        "Value": "arn:aws:cloudformation:us-west-2:394824061124:stack/serenity-hosted/09115590-b700-11f1-aa98-02ffc2993c33"
+      },
+      {
+        "Key": "Name",
+        "Value": "serenity-hosted"
+      },
+      {
+        "Key": "Project",
+        "Value": "serenity-hosted"
+      },
+      {
+        "Key": "aws:cloudformation:stack-name",
+        "Value": "serenity-hosted"
+      }
+    ],
+    "volumes": [
+      "vol-05041f0f083144c1e",
+      "vol-0f1eab5ff4a8c8c29"
+    ]
+  },
+  {
+    "id": "i-066320e63f3682b1e",
+    "type": "t4g.small",
+    "state": "running",
+    "launch": "2026-10-30T08:41:44+00:00",
+    "tags": [
+      {
+        "Key": "Environment",
+        "Value": "production"
+      },
+      {
+        "Key": "aws:ec2launchtemplate:id",
+        "Value": "lt-053e4c8f50d1233a3"
+      },
+      {
+        "Key": "aws:autoscaling:groupName",
+        "Value": "application-fleet-1207e5d"
+      },
+      {
+        "Key": "Project",
+        "Value": "ajent"
+      },
+      {
+        "Key": "aws:ec2launchtemplate:version",
+        "Value": "49"
+      },
+      {
+        "Key": "ManagedBy",
+        "Value": "Pulumi"
+      }
+    ],
+    "volumes": [
+      "vol-0d0c514e08de532a2"
+    ]
+  },
+  {
+    "id": "i-0cb723351e9e9c486",
+    "type": "t4g.small",
+    "state": "running",
+    "launch": "2026-10-30T08:38:42+00:00",
+    "tags": [
+      {
+        "Key": "Project",
+        "Value": "ajent"
+      },
+      {
+        "Key": "Environment",
+        "Value": "production"
+      },
+      {
+        "Key": "ManagedBy",
+        "Value": "Pulumi"
+      },
+      {
+        "Key": "aws:ec2launchtemplate:id",
+        "Value": "lt-053e4c8f50d1233a3"
+      },
+      {
+        "Key": "aws:ec2launchtemplate:version",
+        "Value": "49"
+      },
+      {
+        "Key": "aws:autoscaling:groupName",
+        "Value": "application-fleet-1207e5d"
+      }
+    ],
+    "volumes": [
+      "vol-00b696e876191f841"
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "eni-07c495acf7a9a484a",
+    "type": "interface",
+    "description": "ELB app/sire-production/b87fb4a8f9c6e942",
+    "status": "in-use",
+    "requester": "amazon-elb",
+    "instance": null,
+    "az": "us-west-1a",
+    "public": "50.18.88.126",
+    "addresses": [
+      "50.18.88.126"
+    ]
+  },
+  {
+    "id": "eni-07a0b629cab1ec8dc",
+    "type": "nat_gateway",
+    "description": "Interface for NAT Gateway nat-05f89f0f375beb46d",
+    "status": "in-use",
+    "requester": "541253308265",
+    "instance": null,
+    "az": "us-west-1a",
+    "public": "54.241.91.141",
+    "addresses": [
+      "54.241.91.141"
+    ]
+  },
+  {
+    "id": "eni-06f92ec9ac6d4aab7",
+    "type": "interface",
+    "description": "RDSNetworkInterface",
+    "status": "in-use",
+    "requester": "amazon-rds",
+    "instance": null,
+    "az": "us-west-1a",
+    "public": null,
+    "addresses": []
+  },
+  {
+    "id": "eni-02ddaa7874932bdc0",
+    "type": "interface",
+    "description": "arn:aws:ecs:us-west-1:963910217757:attachment/c7852225-ac94-4b11-92e0-e4859f64ae46",
+    "status": "in-use",
+    "requester": "578734482556",
+    "instance": null,
+    "az": "us-west-1c",
+    "public": null,
+    "addresses": []
+  },
+  {
+    "id": "eni-02cb265d44c689c3f",
+    "type": "interface",
+    "description": "ELB app/sire-production/b87fb4a8f9c6e942",
+    "status": "in-use",
+    "requester": "amazon-elb",
+    "instance": null,
+    "az": "us-west-1c",
+    "public": "13.57.80.26",
+    "addresses": [
+      "13.57.80.26"
+    ]
+  },
+  {
+    "id": "eni-0b3f93d627a2508e0",
+    "type": "interface",
+    "description": "arn:aws:ecs:us-west-1:963910217757:attachment/23ed58c3-5067-4010-b26f-37fcfb628580",
+    "status": "in-use",
+    "requester": "578734482556",
+    "instance": null,
+    "az": "us-west-1c",
+    "public": null,
+    "addresses": []
+  }
+]

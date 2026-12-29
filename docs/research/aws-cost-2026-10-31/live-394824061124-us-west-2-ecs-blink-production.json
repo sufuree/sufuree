@@ -1,0 +1,16 @@
+[
+  {
+    "name": "blink-worker",
+    "desired": 1,
+    "running": 1,
+    "launch": "FARGATE",
+    "taskDefinition": "arn:aws:ecs:us-west-2:394824061124:task-definition/blink-production-worker:223"
+  },
+  {
+    "name": "blink-server",
+    "desired": 2,
+    "running": 2,
+    "launch": "FARGATE",
+    "taskDefinition": "arn:aws:ecs:us-west-2:394824061124:task-definition/blink-production-server:223"
+  }
+]

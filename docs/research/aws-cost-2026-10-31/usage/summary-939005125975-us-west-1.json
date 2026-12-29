@@ -1,0 +1,138 @@
+[
+  {
+    "label": "gist-registry",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "cluster": "gist-registry",
+    "service": "gist-registry",
+    "running": 1,
+    "allocation": {
+      "family": "gist-registry",
+      "cpu": "1024",
+      "memory": "4096",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "registry",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "939005125975.dkr.ecr.us-west-1.amazonaws.com/gist-registry@sha256:25f873cf0fc798f7caf3b6a655f7e307dec6f603a1652c1eb37343f2640801fb"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 0.02296948753534516,
+    "min": 0.0049128240129599965,
+    "max": 5.213575505790586,
+    "sum": 46.30648687125585,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "gist-registry",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "cluster": "gist-registry",
+    "service": "gist-registry",
+    "running": 1,
+    "allocation": {
+      "family": "gist-registry",
+      "cpu": "1024",
+      "memory": "4096",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "registry",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "939005125975.dkr.ecr.us-west-1.amazonaws.com/gist-registry@sha256:25f873cf0fc798f7caf3b6a655f7e307dec6f603a1652c1eb37343f2640801fb"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 0.2081783023369055,
+    "min": 0.009473747573792934,
+    "max": 87.9892578125,
+    "sum": 419.6874575112015,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "gist-registry",
+    "metric": "MemoryUtilization",
+    "stat": "Average",
+    "cluster": "gist-registry",
+    "service": "gist-registry",
+    "running": 1,
+    "allocation": {
+      "family": "gist-registry",
+      "cpu": "1024",
+      "memory": "4096",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "registry",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "939005125975.dkr.ecr.us-west-1.amazonaws.com/gist-registry@sha256:25f873cf0fc798f7caf3b6a655f7e307dec6f603a1652c1eb37343f2640801fb"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 4.720308566219592,
+    "min": 4.392496744791667,
+    "max": 8.2763671875,
+    "sum": 9516.142069498697,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "gist-registry",
+    "metric": "MemoryUtilization",
+    "stat": "Maximum",
+    "cluster": "gist-registry",
+    "service": "gist-registry",
+    "running": 1,
+    "allocation": {
+      "family": "gist-registry",
+      "cpu": "1024",
+      "memory": "4096",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "registry",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "939005125975.dkr.ecr.us-west-1.amazonaws.com/gist-registry@sha256:25f873cf0fc798f7caf3b6a655f7e307dec6f603a1652c1eb37343f2640801fb"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 4.73297361343626,
+    "min": 4.6142578125,
+    "max": 9.66796875,
+    "sum": 9541.6748046875,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  }
+]

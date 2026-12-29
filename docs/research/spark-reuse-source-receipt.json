@@ -1,0 +1,22 @@
+{
+  "captured_at": "2026-11-01T03:10:29.410153+00:00",
+  "repository": "/Users/dndungu/Code/feza-ai/spark",
+  "head": "4f4bca6812e032e3d360c5d7998851c3a65ecd02",
+  "status": " M README.md\n M cmd/spark/main.go\n M docs/devlog.md\n M internal/api/pods_mutate.go\n M internal/api/pods_query.go\n M internal/api/server.go\n M internal/bus/handler_apply.go\n M internal/executor/podman.go\n M internal/executor/podman_test.go\n M internal/manifest/cronjob.go\n M internal/manifest/deployment.go\n M internal/manifest/job.go\n M internal/manifest/parse.go\n M internal/manifest/types.go\n M internal/reconciler/reconciler.go\n M internal/state/store.go\n?? .claude/\n?? docs/adr/016-on-demand-http-workloads.md\n?? docs/adr/017-connection-and-queue-activation.md\n?? docs/ondemand-rollout.md\n?? internal/api/gateway.go\n?? internal/api/gateway_test.go\n?? internal/demand/\n?? internal/gateway/\n?? internal/manifest/ondemand.go\n?? internal/manifest/ondemand_test.go\n?? internal/reconciler/ondemand.go\n?? internal/reconciler/ondemand_test.go\n?? internal/state/ondemand.go\n?? internal/state/ondemand_test.go\n",
+  "files": {
+    "docs/adr/006-resource-aware-scheduling.md": "2fc1be69f00fd6679aafcdeaa2d279e052bb21bdad021c0db6ed4d1fe4538df2",
+    "docs/adr/013-utilization-aware-admission.md": "a8c5d8bdff86bf39f20938be9b51ef1b87d6219182fa14b5bedbbe7ad9693b73",
+    "docs/adr/015-undeclared-memory-admission.md": "498e7d77abe047cbe1bc565b4770ed22d8a8d22e4b940e8f0f8e8150a07cea9e",
+    "docs/adr/016-on-demand-http-workloads.md": "d5d9a3cb0d6bc04305c3d0a02a1ed0bc133186d517a61af0d933402af68ae516",
+    "docs/adr/017-connection-and-queue-activation.md": "f5af2275616cabb1301725a1d13784eae6e2b1ecee13634a27d4f2540462a1a3",
+    "docs/ondemand-rollout.md": "b1f579ca572457d16213dcb7868e384bcbf48201623a21cc4a2bb09f5256d738",
+    "internal/scheduler/scheduler.go": "1efa4e9aee48478ddc6e233b6722c555296eaddfaac5e065a4affb42b95445f9",
+    "internal/executor/podman.go": "44050a1e832f1c2268ecad489f5ac6849759988cc8cc026d8e00004388485261",
+    "internal/state/ondemand.go": "eafa231feb0a07136a4ed5cf7b9443e49b11e015d9762b32cb97ea0570ee7f37",
+    "internal/reconciler/ondemand.go": "9fc255789379bc0b07d21050f0e8487527530b35f6ca8086eb9b1a66806a1d9a",
+    "internal/reconciler/reconciler.go": "6528a2f5c303a2944925fc83ec1918605fc6e10bd15a88194311160a39b2f8eb",
+    "internal/gateway/tcp.go": "10b1f9040c951ea5961257ad3b48eee0317a50eaf514164b1199081d9f89d57d",
+    "internal/demand/github.go": "40d0b5e6cc5ff1acf035c9e0509b3394dab3cddd5f2374824b2c71567e111f3d"
+  },
+  "scope": "Read-only local source and historical deployment notes. No build, tests, provider call or live DGX qualification."
+}

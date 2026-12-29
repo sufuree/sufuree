@@ -1,0 +1,112 @@
+[
+  {
+    "id": "vol-039a76a224f7c88a2",
+    "size": 60,
+    "state": "available",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": null,
+    "attachments": []
+  },
+  {
+    "id": "vol-0f1eab5ff4a8c8c29",
+    "size": 30,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": [
+      {
+        "Key": "Project",
+        "Value": "serenity-hosted"
+      },
+      {
+        "Key": "aws:cloudformation:stack-id",
+        "Value": "arn:aws:cloudformation:us-west-2:394824061124:stack/serenity-hosted/09115590-b700-11f1-aa98-02ffc2993c33"
+      },
+      {
+        "Key": "aws:cloudformation:stack-name",
+        "Value": "serenity-hosted"
+      },
+      {
+        "Key": "aws:cloudformation:logical-id",
+        "Value": "Data"
+      }
+    ],
+    "attachments": [
+      "i-04478b25390caa7ca"
+    ]
+  },
+  {
+    "id": "vol-0539288281a5ff4a4",
+    "size": 40,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": null,
+    "attachments": [
+      "i-0689c545ae2afd7f7"
+    ]
+  },
+  {
+    "id": "vol-00b696e876191f841",
+    "size": 20,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": null,
+    "attachments": [
+      "i-0cb723351e9e9c486"
+    ]
+  },
+  {
+    "id": "vol-041dadba7baa91130",
+    "size": 30,
+    "state": "available",
+    "type": "gp3",
+    "encrypted": false,
+    "tags": null,
+    "attachments": []
+  },
+  {
+    "id": "vol-095f53ce80bac05a6",
+    "size": 40,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": null,
+    "attachments": [
+      "i-0ca3433e6ceda0b2e"
+    ]
+  },
+  {
+    "id": "vol-05041f0f083144c1e",
+    "size": 8,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": null,
+    "attachments": [
+      "i-04478b25390caa7ca"
+    ]
+  },
+  {
+    "id": "vol-020cc0ac3dde3beb2",
+    "size": 40,
+    "state": "available",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": null,
+    "attachments": []
+  },
+  {
+    "id": "vol-0d0c514e08de532a2",
+    "size": 20,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": null,
+    "attachments": [
+      "i-066320e63f3682b1e"
+    ]
+  }
+]

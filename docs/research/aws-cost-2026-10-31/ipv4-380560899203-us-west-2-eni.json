@@ -1,0 +1,59 @@
+[
+  {
+    "id": "eni-0583a348c5bea965b",
+    "type": "interface",
+    "description": "Amazon EKS bora-obs",
+    "status": "in-use",
+    "requester": "958602336205",
+    "instance": null,
+    "az": "us-west-2b",
+    "public": null,
+    "addresses": []
+  },
+  {
+    "id": "eni-0d7dd6b609822f8c0",
+    "type": "interface",
+    "description": "Amazon EKS bora-obs",
+    "status": "in-use",
+    "requester": "958602336205",
+    "instance": null,
+    "az": "us-west-2a",
+    "public": null,
+    "addresses": []
+  },
+  {
+    "id": "eni-0f094bf2a358be379",
+    "type": "interface",
+    "description": "aws-K8S-i-084210490790de3d0",
+    "status": "in-use",
+    "requester": "AROAVRGZSPSBWJOTE244N:i-084210490790de3d0",
+    "instance": "i-084210490790de3d0",
+    "az": "us-west-2a",
+    "public": null,
+    "addresses": []
+  },
+  {
+    "id": "eni-0c0142b04a7250a9f",
+    "type": "interface",
+    "description": "",
+    "status": "in-use",
+    "requester": null,
+    "instance": "i-084210490790de3d0",
+    "az": "us-west-2a",
+    "public": "44.249.169.238",
+    "addresses": [
+      "44.249.169.238"
+    ]
+  },
+  {
+    "id": "eni-0c1eb768e68274928",
+    "type": "interface",
+    "description": "aws-K8S-i-084210490790de3d0",
+    "status": "in-use",
+    "requester": "AROAVRGZSPSBWJOTE244N:i-084210490790de3d0",
+    "instance": "i-084210490790de3d0",
+    "az": "us-west-2a",
+    "public": null,
+    "addresses": []
+  }
+]

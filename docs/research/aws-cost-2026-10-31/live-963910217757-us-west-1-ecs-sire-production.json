@@ -1,0 +1,16 @@
+[
+  {
+    "name": "sire-production-desk",
+    "desired": 1,
+    "running": 1,
+    "launch": "FARGATE",
+    "taskDefinition": "arn:aws:ecs:us-west-1:963910217757:task-definition/sire-production-desk:4"
+  },
+  {
+    "name": "sire-production-api",
+    "desired": 1,
+    "running": 1,
+    "launch": "FARGATE",
+    "taskDefinition": "arn:aws:ecs:us-west-1:963910217757:task-definition/sire-production-api:2"
+  }
+]

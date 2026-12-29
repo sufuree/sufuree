@@ -1,0 +1,9 @@
+[
+  {
+    "name": "ndungu-chat",
+    "desired": 1,
+    "running": 1,
+    "launch": null,
+    "taskDefinition": null
+  }
+]

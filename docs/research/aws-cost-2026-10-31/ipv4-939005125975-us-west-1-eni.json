@@ -1,0 +1,52 @@
+[
+  {
+    "id": "eni-0d0dbebf6343af85e",
+    "type": "interface",
+    "description": "ELB app/gist-registry/7010fa2999950b76",
+    "status": "in-use",
+    "requester": "amazon-elb",
+    "instance": null,
+    "az": "us-west-1c",
+    "public": "52.9.116.114",
+    "addresses": [
+      "52.9.116.114"
+    ]
+  },
+  {
+    "id": "eni-061b52e0c3d12543b",
+    "type": "interface",
+    "description": "ELB app/gist-registry/7010fa2999950b76",
+    "status": "in-use",
+    "requester": "amazon-elb",
+    "instance": null,
+    "az": "us-west-1a",
+    "public": "54.153.54.80",
+    "addresses": [
+      "54.153.54.80"
+    ]
+  },
+  {
+    "id": "eni-01354c9268894cb40",
+    "type": "interface",
+    "description": "arn:aws:ecs:us-west-1:939005125975:attachment/8b25aa23-2dee-4a97-832f-11d0fd1b378c",
+    "status": "in-use",
+    "requester": "578734482556",
+    "instance": null,
+    "az": "us-west-1a",
+    "public": "3.101.107.99",
+    "addresses": [
+      "3.101.107.99"
+    ]
+  },
+  {
+    "id": "eni-0c0e86b3b90b35a0a",
+    "type": "interface",
+    "description": "RDSNetworkInterface",
+    "status": "in-use",
+    "requester": "amazon-rds",
+    "instance": null,
+    "az": "us-west-1a",
+    "public": null,
+    "addresses": []
+  }
+]

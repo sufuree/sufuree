@@ -1,0 +1,50 @@
+{
+  "m0": {
+    "label": "incorporatenigeria-staging",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "instance": "i-064bb96ddd3eed348",
+    "instance_type": "t3.small",
+    "launch": "2026-09-29T03:07:51+00:00"
+  },
+  "m1": {
+    "label": "incorporatenigeria-staging",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "instance": "i-064bb96ddd3eed348",
+    "instance_type": "t3.small",
+    "launch": "2026-09-29T03:07:51+00:00"
+  },
+  "m2": {
+    "label": "incorporatenigeria-staging",
+    "metric": "CPUCreditBalance",
+    "stat": "Minimum",
+    "instance": "i-064bb96ddd3eed348",
+    "instance_type": "t3.small",
+    "launch": "2026-09-29T03:07:51+00:00"
+  },
+  "m3": {
+    "label": "incorporatenigeria-staging",
+    "metric": "CPUSurplusCreditsCharged",
+    "stat": "Sum",
+    "instance": "i-064bb96ddd3eed348",
+    "instance_type": "t3.small",
+    "launch": "2026-09-29T03:07:51+00:00"
+  },
+  "m4": {
+    "label": "incorporatenigeria-staging",
+    "metric": "NetworkIn",
+    "stat": "Sum",
+    "instance": "i-064bb96ddd3eed348",
+    "instance_type": "t3.small",
+    "launch": "2026-09-29T03:07:51+00:00"
+  },
+  "m5": {
+    "label": "incorporatenigeria-staging",
+    "metric": "NetworkOut",
+    "stat": "Sum",
+    "instance": "i-064bb96ddd3eed348",
+    "instance_type": "t3.small",
+    "launch": "2026-09-29T03:07:51+00:00"
+  }
+}

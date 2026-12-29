@@ -1,0 +1,267 @@
+[
+  {
+    "id": "eni-0a36d07b689d51067",
+    "type": "interface",
+    "description": "ELB app/ecs-express-gateway-alb-f7ffdd24/43874e52f0b0b655",
+    "status": "in-use",
+    "requester": "amazon-elb",
+    "instance": null,
+    "az": "us-west-2d",
+    "public": "34.209.105.239",
+    "addresses": [
+      "34.209.105.239"
+    ]
+  },
+  {
+    "id": "eni-0e0475307b7abf725",
+    "type": "interface",
+    "description": "",
+    "status": "in-use",
+    "requester": null,
+    "instance": "i-04478b25390caa7ca",
+    "az": "us-west-2d",
+    "public": "32.186.242.177",
+    "addresses": [
+      "32.186.242.177"
+    ]
+  },
+  {
+    "id": "eni-0992a083e6a41a165",
+    "type": "interface",
+    "description": "ELB app/ecs-express-gateway-alb-f7ffdd24/43874e52f0b0b655",
+    "status": "in-use",
+    "requester": "amazon-elb",
+    "instance": null,
+    "az": "us-west-2c",
+    "public": "35.155.102.247",
+    "addresses": [
+      "35.155.102.247"
+    ]
+  },
+  {
+    "id": "eni-0a3ef72a1105eeb39",
+    "type": "interface",
+    "description": "ELB app/ecs-express-gateway-alb-f7ffdd24/43874e52f0b0b655",
+    "status": "in-use",
+    "requester": "amazon-elb",
+    "instance": null,
+    "az": "us-west-2a",
+    "public": "54.200.97.10",
+    "addresses": [
+      "54.200.97.10"
+    ]
+  },
+  {
+    "id": "eni-0aeec9f596867191f",
+    "type": "interface",
+    "description": "arn:aws:ecs:us-west-2:394824061124:attachment/4f6ba991-b98d-4e9e-8e1d-25aa3affbcb2",
+    "status": "in-use",
+    "requester": "578734482556",
+    "instance": null,
+    "az": "us-west-2a",
+    "public": "54.69.71.7",
+    "addresses": [
+      "54.69.71.7"
+    ]
+  },
+  {
+    "id": "eni-095ee3d2ab6313d3e",
+    "type": "interface",
+    "description": "",
+    "status": "in-use",
+    "requester": null,
+    "instance": "i-0ca3433e6ceda0b2e",
+    "az": "us-west-2a",
+    "public": "54.188.155.119",
+    "addresses": [
+      "54.188.155.119"
+    ]
+  },
+  {
+    "id": "eni-07ea51ca902b403a4",
+    "type": "interface",
+    "description": "",
+    "status": "in-use",
+    "requester": null,
+    "instance": "i-0689c545ae2afd7f7",
+    "az": "us-west-2a",
+    "public": "54.190.167.195",
+    "addresses": [
+      "54.190.167.195"
+    ]
+  },
+  {
+    "id": "eni-0c12ab2c393dd1c24",
+    "type": "interface",
+    "description": "",
+    "status": "in-use",
+    "requester": null,
+    "instance": "i-066320e63f3682b1e",
+    "az": "us-west-2a",
+    "public": "52.36.68.33",
+    "addresses": [
+      "52.36.68.33"
+    ]
+  },
+  {
+    "id": "eni-044f4304c9308d796",
+    "type": "efs",
+    "description": "EFS mount target for fs-055614c1e1df3ec5f (fsmt-04ecf687732290deb)",
+    "status": "in-use",
+    "requester": "086616648226",
+    "instance": null,
+    "az": "us-west-2a",
+    "public": null,
+    "addresses": []
+  },
+  {
+    "id": "eni-0f6323d5f2a3301ab",
+    "type": "network_load_balancer",
+    "description": "ELB net/blink-production-ac89a83/10c90fd64a6c9e1e",
+    "status": "in-use",
+    "requester": "693054447076",
+    "instance": null,
+    "az": "us-west-2a",
+    "public": "16.145.4.253",
+    "addresses": [
+      "16.145.4.253"
+    ]
+  },
+  {
+    "id": "eni-000b5edec6b80fd78",
+    "type": "interface",
+    "description": "ELB app/public-edge-e8e180d/fb61bfb8b6883667",
+    "status": "in-use",
+    "requester": "amazon-elb",
+    "instance": null,
+    "az": "us-west-2a",
+    "public": "44.225.234.156",
+    "addresses": [
+      "44.225.234.156"
+    ]
+  },
+  {
+    "id": "eni-04ad486fa762f7f45",
+    "type": "interface",
+    "description": "arn:aws:ecs:us-west-2:394824061124:attachment/07bb2664-c418-44c6-aa09-6c7870cbc71c",
+    "status": "in-use",
+    "requester": "578734482556",
+    "instance": null,
+    "az": "us-west-2b",
+    "public": "16.148.199.113",
+    "addresses": [
+      "16.148.199.113"
+    ]
+  },
+  {
+    "id": "eni-0367432ee1ec8cff7",
+    "type": "interface",
+    "description": "RDSNetworkInterface",
+    "status": "in-use",
+    "requester": "amazon-rds",
+    "instance": null,
+    "az": "us-west-2b",
+    "public": null,
+    "addresses": []
+  },
+  {
+    "id": "eni-001483c4b75c707f7",
+    "type": "interface",
+    "description": "arn:aws:ecs:us-west-2:394824061124:attachment/fe01d15c-42ee-404e-a3c8-e14a79d7e17d",
+    "status": "in-use",
+    "requester": "578734482556",
+    "instance": null,
+    "az": "us-west-2b",
+    "public": "44.251.225.166",
+    "addresses": [
+      "44.251.225.166"
+    ]
+  },
+  {
+    "id": "eni-0cdfc9abd96407205",
+    "type": "interface",
+    "description": "ELB app/public-edge-e8e180d/fb61bfb8b6883667",
+    "status": "in-use",
+    "requester": "amazon-elb",
+    "instance": null,
+    "az": "us-west-2b",
+    "public": "44.230.138.197",
+    "addresses": [
+      "44.230.138.197"
+    ]
+  },
+  {
+    "id": "eni-0327e6f4856f9137e",
+    "type": "interface",
+    "description": "",
+    "status": "in-use",
+    "requester": null,
+    "instance": "i-0cb723351e9e9c486",
+    "az": "us-west-2b",
+    "public": "54.189.165.20",
+    "addresses": [
+      "54.189.165.20"
+    ]
+  },
+  {
+    "id": "eni-073c02bed07a015d3",
+    "type": "efs",
+    "description": "EFS mount target for fs-055614c1e1df3ec5f (fsmt-04ca72759f823241e)",
+    "status": "in-use",
+    "requester": "086616648226",
+    "instance": null,
+    "az": "us-west-2b",
+    "public": null,
+    "addresses": []
+  },
+  {
+    "id": "eni-03ac6259ccc79dd24",
+    "type": "interface",
+    "description": "RDSNetworkInterface",
+    "status": "in-use",
+    "requester": "amazon-rds",
+    "instance": null,
+    "az": "us-west-2b",
+    "public": null,
+    "addresses": []
+  },
+  {
+    "id": "eni-0c8a39e6bef36e333",
+    "type": "interface",
+    "description": "ELB app/ecs-express-gateway-alb-f7ffdd24/43874e52f0b0b655",
+    "status": "in-use",
+    "requester": "amazon-elb",
+    "instance": null,
+    "az": "us-west-2b",
+    "public": "52.37.223.253",
+    "addresses": [
+      "52.37.223.253"
+    ]
+  },
+  {
+    "id": "eni-04468e656e6fde54b",
+    "type": "network_load_balancer",
+    "description": "ELB net/blink-production-ac89a83/10c90fd64a6c9e1e",
+    "status": "in-use",
+    "requester": "799305592808",
+    "instance": null,
+    "az": "us-west-2b",
+    "public": "32.184.68.202",
+    "addresses": [
+      "32.184.68.202"
+    ]
+  },
+  {
+    "id": "eni-0dfca22ea14c1dd4e",
+    "type": "interface",
+    "description": "arn:aws:ecs:us-west-2:394824061124:attachment/081e3415-fbb5-4310-b4c7-a561f0313508",
+    "status": "in-use",
+    "requester": "578734482556",
+    "instance": null,
+    "az": "us-west-2b",
+    "public": "184.34.224.11",
+    "addresses": [
+      "184.34.224.11"
+    ]
+  }
+]

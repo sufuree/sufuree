@@ -1,0 +1,33 @@
+[
+  {
+    "id": "i-064bb96ddd3eed348",
+    "type": "t3.small",
+    "state": "running",
+    "launch": "2026-09-29T03:07:51+00:00",
+    "tags": [
+      {
+        "Key": "Name",
+        "Value": "incorporatenigeria-staging"
+      },
+      {
+        "Key": "Project",
+        "Value": "incorporatenigeria"
+      },
+      {
+        "Key": "Purpose",
+        "Value": "temporary-client-preview"
+      },
+      {
+        "Key": "ManagedBy",
+        "Value": "terraform"
+      },
+      {
+        "Key": "Environment",
+        "Value": "staging"
+      }
+    ],
+    "volumes": [
+      "vol-0835abfa69103c6cc"
+    ]
+  }
+]

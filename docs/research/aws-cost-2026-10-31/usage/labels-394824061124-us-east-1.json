@@ -1,0 +1,146 @@
+{
+  "m0": {
+    "label": "zati-cloud-qualification",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "instance": "i-0fa5c7a5647d56181",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-29T20:14:55+00:00"
+  },
+  "m1": {
+    "label": "zati-cloud-qualification",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "instance": "i-0fa5c7a5647d56181",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-29T20:14:55+00:00"
+  },
+  "m2": {
+    "label": "zati-cloud-qualification",
+    "metric": "CPUCreditBalance",
+    "stat": "Minimum",
+    "instance": "i-0fa5c7a5647d56181",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-29T20:14:55+00:00"
+  },
+  "m3": {
+    "label": "zati-cloud-qualification",
+    "metric": "CPUSurplusCreditsCharged",
+    "stat": "Sum",
+    "instance": "i-0fa5c7a5647d56181",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-29T20:14:55+00:00"
+  },
+  "m4": {
+    "label": "zati-cloud-qualification",
+    "metric": "NetworkIn",
+    "stat": "Sum",
+    "instance": "i-0fa5c7a5647d56181",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-29T20:14:55+00:00"
+  },
+  "m5": {
+    "label": "zati-cloud-qualification",
+    "metric": "NetworkOut",
+    "stat": "Sum",
+    "instance": "i-0fa5c7a5647d56181",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-29T20:14:55+00:00"
+  },
+  "m6": {
+    "label": "i-0f6175ead62e99690",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "instance": "i-0f6175ead62e99690",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T22:44:41+00:00"
+  },
+  "m7": {
+    "label": "i-0f6175ead62e99690",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "instance": "i-0f6175ead62e99690",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T22:44:41+00:00"
+  },
+  "m8": {
+    "label": "i-0f6175ead62e99690",
+    "metric": "CPUCreditBalance",
+    "stat": "Minimum",
+    "instance": "i-0f6175ead62e99690",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T22:44:41+00:00"
+  },
+  "m9": {
+    "label": "i-0f6175ead62e99690",
+    "metric": "CPUSurplusCreditsCharged",
+    "stat": "Sum",
+    "instance": "i-0f6175ead62e99690",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T22:44:41+00:00"
+  },
+  "m10": {
+    "label": "i-0f6175ead62e99690",
+    "metric": "NetworkIn",
+    "stat": "Sum",
+    "instance": "i-0f6175ead62e99690",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T22:44:41+00:00"
+  },
+  "m11": {
+    "label": "i-0f6175ead62e99690",
+    "metric": "NetworkOut",
+    "stat": "Sum",
+    "instance": "i-0f6175ead62e99690",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T22:44:41+00:00"
+  },
+  "m12": {
+    "label": "zati-sites",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "instance": "i-071d2851432299d76",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T05:42:47+00:00"
+  },
+  "m13": {
+    "label": "zati-sites",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "instance": "i-071d2851432299d76",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T05:42:47+00:00"
+  },
+  "m14": {
+    "label": "zati-sites",
+    "metric": "CPUCreditBalance",
+    "stat": "Minimum",
+    "instance": "i-071d2851432299d76",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T05:42:47+00:00"
+  },
+  "m15": {
+    "label": "zati-sites",
+    "metric": "CPUSurplusCreditsCharged",
+    "stat": "Sum",
+    "instance": "i-071d2851432299d76",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T05:42:47+00:00"
+  },
+  "m16": {
+    "label": "zati-sites",
+    "metric": "NetworkIn",
+    "stat": "Sum",
+    "instance": "i-071d2851432299d76",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T05:42:47+00:00"
+  },
+  "m17": {
+    "label": "zati-sites",
+    "metric": "NetworkOut",
+    "stat": "Sum",
+    "instance": "i-071d2851432299d76",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-20T05:42:47+00:00"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "family": "sire-production-api",
+  "cpu": "256",
+  "memory": "512",
+  "platform": {
+    "cpuArchitecture": "X86_64",
+    "operatingSystemFamily": "LINUX"
+  },
+  "containers": [
+    {
+      "name": "api",
+      "cpu": 0,
+      "memory": null,
+      "memoryReservation": null,
+      "image": "963910217757.dkr.ecr.us-west-1.amazonaws.com/sire-production-api@sha256:ae8f0c0375d14070af891f6f07f4de9e6539e0898b4b672b624878fd327f8795"
+    }
+  ]
+}

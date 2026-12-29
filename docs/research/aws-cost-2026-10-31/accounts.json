@@ -1,0 +1,32 @@
+[
+    {
+        "Id": "939005125975",
+        "Name": "gist-registry",
+        "Status": "ACTIVE"
+    },
+    {
+        "Id": "788292453590",
+        "Name": "sire-staging",
+        "Status": "ACTIVE"
+    },
+    {
+        "Id": "394824061124",
+        "Name": "sirerun",
+        "Status": "ACTIVE"
+    },
+    {
+        "Id": "963910217757",
+        "Name": "sire-production",
+        "Status": "ACTIVE"
+    },
+    {
+        "Id": "964819360652",
+        "Name": "personal",
+        "Status": "ACTIVE"
+    },
+    {
+        "Id": "380560899203",
+        "Name": "observability",
+        "Status": "ACTIVE"
+    }
+]

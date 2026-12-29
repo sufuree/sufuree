@@ -1,0 +1,9 @@
+[
+  {
+    "name": "ferro-hosted",
+    "desired": 0,
+    "running": 0,
+    "launch": "FARGATE",
+    "taskDefinition": "arn:aws:ecs:us-west-2:394824061124:task-definition/ferro-hosted:4"
+  }
+]

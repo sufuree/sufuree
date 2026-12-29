@@ -1,0 +1,9 @@
+[
+  {
+    "name": "gist-registry",
+    "desired": 1,
+    "running": 1,
+    "launch": null,
+    "taskDefinition": "arn:aws:ecs:us-west-1:939005125975:task-definition/gist-registry:40"
+  }
+]

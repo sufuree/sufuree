@@ -1,0 +1,30 @@
+[
+  {
+    "id": "vol-0835abfa69103c6cc",
+    "size": 16,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": [
+      {
+        "Key": "Project",
+        "Value": "incorporatenigeria"
+      },
+      {
+        "Key": "Purpose",
+        "Value": "temporary-client-preview"
+      },
+      {
+        "Key": "Environment",
+        "Value": "staging"
+      },
+      {
+        "Key": "ManagedBy",
+        "Value": "terraform"
+      }
+    ],
+    "attachments": [
+      "i-064bb96ddd3eed348"
+    ]
+  }
+]

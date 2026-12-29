@@ -1,0 +1,1348 @@
+{
+  "GroupDefinitions": [
+    {
+      "Type": "DIMENSION",
+      "Key": "LINKED_ACCOUNT"
+    },
+    {
+      "Type": "DIMENSION",
+      "Key": "REGION"
+    }
+  ],
+  "ResultsByTime": [
+    {
+      "TimePeriod": {
+        "Start": "2026-10-24",
+        "End": "2026-10-25"
+      },
+      "Total": {},
+      "Groups": [
+        {
+          "Keys": [
+            "380560899203",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "380560899203",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "4.7646067293",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1888.8071219623",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.0161290298",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-east-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.9073391183",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1369.9086993751",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.9007555236",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "5394.8045920468",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "11.6999419433",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "38062.3901862397",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "788292453590",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.1729143157",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "8963.3237227871",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.001344086",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "2.0939904974",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "241.5526351461",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "3.9513291637",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "200.2006022289",
+              "Unit": "N/A"
+            }
+          }
+        }
+      ],
+      "Estimated": true
+    },
+    {
+      "TimePeriod": {
+        "Start": "2026-10-25",
+        "End": "2026-10-26"
+      },
+      "Total": {},
+      "Groups": [
+        {
+          "Keys": [
+            "380560899203",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "380560899203",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "4.7657763838",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1889.2872092219",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.0161290298",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-east-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.9192692217",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "2062.3242680212",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.9155155287",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "5825.8195783378",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "12.2360855278",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "38891.3395154353",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "788292453590",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.1729161423",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "8963.4315070304",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.001344086",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "2.0947349834",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "241.7822670285",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "3.9418257391",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "200.1868807292",
+              "Unit": "N/A"
+            }
+          }
+        }
+      ],
+      "Estimated": true
+    },
+    {
+      "TimePeriod": {
+        "Start": "2026-10-26",
+        "End": "2026-10-27"
+      },
+      "Total": {},
+      "Groups": [
+        {
+          "Keys": [
+            "380560899203",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "380560899203",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "4.7641426637",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1889.0854728665",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.0161290298",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-east-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.9140470018",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1508.9091699128",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.9301779861",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "6119.2387798685",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "11.6852794811",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "36978.6571479009",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "788292453590",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.1729205253",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "8975.7189764389",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.001344086",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "2.0936332166",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "241.5059102667",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "4.2261144351",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "205.887797796",
+              "Unit": "N/A"
+            }
+          }
+        }
+      ],
+      "Estimated": true
+    },
+    {
+      "TimePeriod": {
+        "Start": "2026-10-27",
+        "End": "2026-10-28"
+      },
+      "Total": {},
+      "Groups": [
+        {
+          "Keys": [
+            "380560899203",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "380560899203",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "4.7629949856",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1888.7587595163",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.0161290298",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-east-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.8974875979",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1280.8064831189",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.9405999742",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "5491.4078512132",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "11.6925295313",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "38999.14759045",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "788292453590",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.1729120986",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "8970.5557170784",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.001344086",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "2.0935991396",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "241.5070126062",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "3.9473598463",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "200.3321680038",
+              "Unit": "N/A"
+            }
+          }
+        }
+      ],
+      "Estimated": true
+    },
+    {
+      "TimePeriod": {
+        "Start": "2026-10-28",
+        "End": "2026-10-29"
+      },
+      "Total": {},
+      "Groups": [
+        {
+          "Keys": [
+            "380560899203",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "380560899203",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "4.7628134564",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1888.935852489",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.0161290298",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-east-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.8962062465",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1264.7945362936",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.9406415321",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "5578.4081035042",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "11.7295909371",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "37210.9279217294",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "788292453590",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.1729116664",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "8973.4207391038",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.001344086",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "2.0933169106",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "259.3384199831",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "4.0201156168",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "201.7356217989",
+              "Unit": "N/A"
+            }
+          }
+        }
+      ],
+      "Estimated": true
+    },
+    {
+      "TimePeriod": {
+        "Start": "2026-10-29",
+        "End": "2026-10-30"
+      },
+      "Total": {},
+      "Groups": [
+        {
+          "Keys": [
+            "380560899203",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "380560899203",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "4.7643753298",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1888.931367565",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.017473118",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-east-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.8668454162",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1729.1127531758",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.9406930914",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "5687.4083357686",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "13.827408877",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "40264.383978299",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "788292453590",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.1729046137",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "8974.5930568837",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.001344086",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "2.0941810177",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "247.5019872594",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "4.1548261824",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "205.234188493",
+              "Unit": "N/A"
+            }
+          }
+        }
+      ],
+      "Estimated": true
+    },
+    {
+      "TimePeriod": {
+        "Start": "2026-10-30",
+        "End": "2026-10-31"
+      },
+      "Total": {},
+      "Groups": [
+        {
+          "Keys": [
+            "380560899203",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "380560899203",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "4.7652953882",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1888.4694418848",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.017473118",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-east-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.6943041418",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1425.9919052232",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.9407531635",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "5820.4085916232",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "394824061124",
+            "us-west-2"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "12.3858638222",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "46151.9474344205",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "788292453590",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0.1544631795",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "1712.7787791726",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.001344086",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "939005125975",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "2.0985385945",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "241.8763782797",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "global"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "0",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "0.00268817",
+              "Unit": "N/A"
+            }
+          }
+        },
+        {
+          "Keys": [
+            "963910217757",
+            "us-west-1"
+          ],
+          "Metrics": {
+            "UnblendedCost": {
+              "Amount": "3.979063781",
+              "Unit": "USD"
+            },
+            "UsageQuantity": {
+              "Amount": "201.4936188176",
+              "Unit": "N/A"
+            }
+          }
+        }
+      ],
+      "Estimated": true
+    }
+  ],
+  "DimensionValueAttributes": [
+    {
+      "Value": "380560899203",
+      "Attributes": {
+        "description": "observability"
+      }
+    },
+    {
+      "Value": "394824061124",
+      "Attributes": {
+        "description": "sirerun"
+      }
+    },
+    {
+      "Value": "788292453590",
+      "Attributes": {
+        "description": "sire-staging"
+      }
+    },
+    {
+      "Value": "939005125975",
+      "Attributes": {
+        "description": "gist-registry"
+      }
+    },
+    {
+      "Value": "963910217757",
+      "Attributes": {
+        "description": "sire-production"
+      }
+    }
+  ]
+}

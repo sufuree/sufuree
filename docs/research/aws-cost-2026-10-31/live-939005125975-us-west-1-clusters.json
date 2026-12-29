@@ -1,0 +1,5 @@
+{
+  "clusterArns": [
+    "arn:aws:ecs:us-west-1:939005125975:cluster/gist-registry"
+  ]
+}

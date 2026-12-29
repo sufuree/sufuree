@@ -1,0 +1,20 @@
+[
+  {
+    "ip": "13.57.80.26",
+    "allocation": "eipalloc-030cd1540cbf4eed1",
+    "eni": "eni-02cb265d44c689c3f",
+    "instance": null
+  },
+  {
+    "ip": "50.18.88.126",
+    "allocation": "eipalloc-0dd62d94497f82548",
+    "eni": "eni-07c495acf7a9a484a",
+    "instance": null
+  },
+  {
+    "ip": "54.241.91.141",
+    "allocation": "eipalloc-0a429320a00c7ea0e",
+    "eni": "eni-07a0b629cab1ec8dc",
+    "instance": null
+  }
+]

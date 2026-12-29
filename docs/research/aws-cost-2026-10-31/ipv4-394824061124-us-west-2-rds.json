@@ -1,0 +1,12 @@
+[
+  {
+    "id": "blink-production0bf0ad9",
+    "public": false,
+    "az": "us-west-2b"
+  },
+  {
+    "id": "databaseee54f41",
+    "public": false,
+    "az": "us-west-2b"
+  }
+]

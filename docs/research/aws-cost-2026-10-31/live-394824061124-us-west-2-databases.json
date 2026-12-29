@@ -1,0 +1,42 @@
+[
+  {
+    "id": "blink-production0bf0ad9",
+    "class": "db.t4g.micro",
+    "status": "available",
+    "engine": "postgres",
+    "version": "17.9",
+    "storage": 20,
+    "multiAZ": false,
+    "backupDays": 7,
+    "tags": [
+      {
+        "Key": "Name",
+        "Value": "blink-production"
+      }
+    ]
+  },
+  {
+    "id": "databaseee54f41",
+    "class": "db.t4g.micro",
+    "status": "available",
+    "engine": "postgres",
+    "version": "16.13",
+    "storage": 20,
+    "multiAZ": false,
+    "backupDays": 7,
+    "tags": [
+      {
+        "Key": "Project",
+        "Value": "ajent"
+      },
+      {
+        "Key": "Environment",
+        "Value": "production"
+      },
+      {
+        "Key": "ManagedBy",
+        "Value": "Pulumi"
+      }
+    ]
+  }
+]

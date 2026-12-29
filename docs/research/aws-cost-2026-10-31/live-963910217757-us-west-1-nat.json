@@ -1,0 +1,12 @@
+[
+  {
+    "id": "nat-05f89f0f375beb46d",
+    "state": "available",
+    "tags": [
+      {
+        "Key": "ajent-capability",
+        "Value": "infrastructure.vpc-network"
+      }
+    ]
+  }
+]

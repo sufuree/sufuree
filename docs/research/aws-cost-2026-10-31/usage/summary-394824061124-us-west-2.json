@@ -1,0 +1,954 @@
+[
+  {
+    "label": "ajent-social-ci-arm64-1",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "instance": "i-0689c545ae2afd7f7",
+    "instance_type": "t4g.large",
+    "launch": "2026-09-11T05:49:21+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 4.049056041532129,
+    "min": 0.32826437174383066,
+    "max": 86.84371994984114,
+    "sum": 8162.896979728772,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-arm64-1",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "instance": "i-0689c545ae2afd7f7",
+    "instance_type": "t4g.large",
+    "launch": "2026-09-11T05:49:21+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 4.999646182420397,
+    "min": 0.5238214018458469,
+    "max": 93.7260328787222,
+    "sum": 10079.286703759522,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-arm64-1",
+    "metric": "CPUCreditBalance",
+    "stat": "Minimum",
+    "instance": "i-0689c545ae2afd7f7",
+    "instance_type": "t4g.large",
+    "launch": "2026-09-11T05:49:21+00:00",
+    "count": 2015,
+    "status": "Complete",
+    "mean": 859.2879535817121,
+    "min": 741.0665591333334,
+    "max": 864.0,
+    "sum": 1731465.22646715,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-arm64-1",
+    "metric": "CPUSurplusCreditsCharged",
+    "stat": "Sum",
+    "instance": "i-0689c545ae2afd7f7",
+    "instance_type": "t4g.large",
+    "launch": "2026-09-11T05:49:21+00:00",
+    "count": 2015,
+    "status": "Complete",
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "sum": 0.0,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-arm64-1",
+    "metric": "NetworkIn",
+    "stat": "Sum",
+    "instance": "i-0689c545ae2afd7f7",
+    "instance_type": "t4g.large",
+    "launch": "2026-09-11T05:49:21+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 9048526.626488095,
+    "min": 10235.0,
+    "max": 1485670685.0,
+    "sum": 18241829679.0,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-arm64-1",
+    "metric": "NetworkOut",
+    "stat": "Sum",
+    "instance": "i-0689c545ae2afd7f7",
+    "instance_type": "t4g.large",
+    "launch": "2026-09-11T05:49:21+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 4198990.761904762,
+    "min": 17031.0,
+    "max": 632169795.0,
+    "sum": 8465165376.0,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-x64-1",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "instance": "i-0ca3433e6ceda0b2e",
+    "instance_type": "t3.large",
+    "launch": "2026-09-12T03:01:40+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 1.4058640945987115,
+    "min": 0.3183843118439517,
+    "max": 61.10829147114553,
+    "sum": 2834.2220147110024,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-x64-1",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "instance": "i-0ca3433e6ceda0b2e",
+    "instance_type": "t3.large",
+    "launch": "2026-09-12T03:01:40+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 2.2356190441838844,
+    "min": 0.3330391487519358,
+    "max": 98.3350849974142,
+    "sum": 4507.0079930747115,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-x64-1",
+    "metric": "CPUCreditBalance",
+    "stat": "Minimum",
+    "instance": "i-0ca3433e6ceda0b2e",
+    "instance_type": "t3.large",
+    "launch": "2026-09-12T03:01:40+00:00",
+    "count": 2010,
+    "status": "Complete",
+    "mean": 863.9362567616417,
+    "min": 856.7243328333333,
+    "max": 864.0,
+    "sum": 1736511.8760909,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-x64-1",
+    "metric": "CPUSurplusCreditsCharged",
+    "stat": "Sum",
+    "instance": "i-0ca3433e6ceda0b2e",
+    "instance_type": "t3.large",
+    "launch": "2026-09-12T03:01:40+00:00",
+    "count": 2010,
+    "status": "Complete",
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "sum": 0.0,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-x64-1",
+    "metric": "NetworkIn",
+    "stat": "Sum",
+    "instance": "i-0ca3433e6ceda0b2e",
+    "instance_type": "t3.large",
+    "launch": "2026-09-12T03:01:40+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 23370074.074900795,
+    "min": 10009.0,
+    "max": 2144096436.0,
+    "sum": 47114069335.0,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent-social-ci-x64-1",
+    "metric": "NetworkOut",
+    "stat": "Sum",
+    "instance": "i-0ca3433e6ceda0b2e",
+    "instance_type": "t3.large",
+    "launch": "2026-09-12T03:01:40+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 14353069.848710317,
+    "min": 16691.0,
+    "max": 1493354234.0,
+    "sum": 28935788815.0,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "serenity-hosted",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "instance": "i-04478b25390caa7ca",
+    "instance_type": "t4g.small",
+    "launch": "2026-09-23T03:41:27+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 0.35578066041038864,
+    "min": 0.2499845226120876,
+    "max": 4.43162213734351,
+    "sum": 717.2538113873435,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "serenity-hosted",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "instance": "i-04478b25390caa7ca",
+    "instance_type": "t4g.small",
+    "launch": "2026-09-23T03:41:27+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 0.5772635575714504,
+    "min": 0.3162397430135983,
+    "max": 12.424686262108452,
+    "sum": 1163.763332064044,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "serenity-hosted",
+    "metric": "CPUCreditBalance",
+    "stat": "Minimum",
+    "instance": "i-04478b25390caa7ca",
+    "instance_type": "t4g.small",
+    "launch": "2026-09-23T03:41:27+00:00",
+    "count": 2015,
+    "status": "Complete",
+    "mean": 576.0,
+    "min": 576.0,
+    "max": 576.0,
+    "sum": 1160640.0,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "serenity-hosted",
+    "metric": "CPUSurplusCreditsCharged",
+    "stat": "Sum",
+    "instance": "i-04478b25390caa7ca",
+    "instance_type": "t4g.small",
+    "launch": "2026-09-23T03:41:27+00:00",
+    "count": 2015,
+    "status": "Complete",
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "sum": 0.0,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "serenity-hosted",
+    "metric": "NetworkIn",
+    "stat": "Sum",
+    "instance": "i-04478b25390caa7ca",
+    "instance_type": "t4g.small",
+    "launch": "2026-09-23T03:41:27+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 47902.26091269841,
+    "min": 6190.0,
+    "max": 12963178.0,
+    "sum": 96570958.0,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "serenity-hosted",
+    "metric": "NetworkOut",
+    "stat": "Sum",
+    "instance": "i-04478b25390caa7ca",
+    "instance_type": "t4g.small",
+    "launch": "2026-09-23T03:41:27+00:00",
+    "count": 2016,
+    "status": "Complete",
+    "mean": 214944.61160714287,
+    "min": 9660.0,
+    "max": 3491507.0,
+    "sum": 433328337.0,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "instance": "i-066320e63f3682b1e",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:41:44+00:00",
+    "count": 505,
+    "status": "Complete",
+    "mean": 0.8759199122231343,
+    "min": 0.7131667188353951,
+    "max": 20.55627957135038,
+    "sum": 442.33955567268276,
+    "first": "2026-10-30T01:36:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "instance": "i-066320e63f3682b1e",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:41:44+00:00",
+    "count": 505,
+    "status": "Complete",
+    "mean": 1.355889305414712,
+    "min": 1.2004601764009535,
+    "max": 52.56147711569518,
+    "sum": 684.7240992344297,
+    "first": "2026-10-30T01:36:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "CPUCreditBalance",
+    "stat": "Minimum",
+    "instance": "i-066320e63f3682b1e",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:41:44+00:00",
+    "count": 504,
+    "status": "Complete",
+    "mean": 403.4927868291336,
+    "min": 0.0,
+    "max": 576.0,
+    "sum": 203360.36456188333,
+    "first": "2026-10-30T01:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "CPUSurplusCreditsCharged",
+    "stat": "Sum",
+    "instance": "i-066320e63f3682b1e",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:41:44+00:00",
+    "count": 504,
+    "status": "Complete",
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "sum": 0.0,
+    "first": "2026-10-30T01:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "NetworkIn",
+    "stat": "Sum",
+    "instance": "i-066320e63f3682b1e",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:41:44+00:00",
+    "count": 505,
+    "status": "Complete",
+    "mean": 588954.8851485149,
+    "min": 343806.0,
+    "max": 93762872.0,
+    "sum": 297422217.0,
+    "first": "2026-10-30T01:36:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "NetworkOut",
+    "stat": "Sum",
+    "instance": "i-066320e63f3682b1e",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:41:44+00:00",
+    "count": 505,
+    "status": "Complete",
+    "mean": 671402.8891089109,
+    "min": 506609.0,
+    "max": 4173559.0,
+    "sum": 339058459.0,
+    "first": "2026-10-30T01:36:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "instance": "i-0cb723351e9e9c486",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:38:42+00:00",
+    "count": 506,
+    "status": "Complete",
+    "mean": 0.937339724249634,
+    "min": 0.7701832683002353,
+    "max": 23.958939590023117,
+    "sum": 474.2939004703148,
+    "first": "2026-10-30T01:31:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "instance": "i-0cb723351e9e9c486",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:38:42+00:00",
+    "count": 506,
+    "status": "Complete",
+    "mean": 1.4433138392671776,
+    "min": 1.2482732220428407,
+    "max": 47.916666666666664,
+    "sum": 730.3168026691918,
+    "first": "2026-10-30T01:31:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "CPUCreditBalance",
+    "stat": "Minimum",
+    "instance": "i-0cb723351e9e9c486",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:38:42+00:00",
+    "count": 505,
+    "status": "Complete",
+    "mean": 403.0577165332343,
+    "min": 0.0,
+    "max": 576.0,
+    "sum": 203544.14684928334,
+    "first": "2026-10-30T01:36:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "CPUSurplusCreditsCharged",
+    "stat": "Sum",
+    "instance": "i-0cb723351e9e9c486",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:38:42+00:00",
+    "count": 505,
+    "status": "Complete",
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "sum": 0.0,
+    "first": "2026-10-30T01:36:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "NetworkIn",
+    "stat": "Sum",
+    "instance": "i-0cb723351e9e9c486",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:38:42+00:00",
+    "count": 505,
+    "status": "Complete",
+    "mean": 583870.0613861387,
+    "min": 346830.0,
+    "max": 94598250.0,
+    "sum": 294854381.0,
+    "first": "2026-10-30T01:36:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ajent",
+    "metric": "NetworkOut",
+    "stat": "Sum",
+    "instance": "i-0cb723351e9e9c486",
+    "instance_type": "t4g.small",
+    "launch": "2026-10-30T08:38:42+00:00",
+    "count": 505,
+    "status": "Complete",
+    "mean": 660707.4158415842,
+    "min": 534813.0,
+    "max": 3338962.0,
+    "sum": 333657245.0,
+    "first": "2026-10-30T01:36:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "blink-worker",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "cluster": "blink-production",
+    "service": "blink-worker",
+    "running": 1,
+    "allocation": {
+      "family": "blink-production-worker",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "blink-worker",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/blink-backend:1079b9a1fe6727b2aff00f1b21fc076aa85c5e89-worker"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 0.5680389445434865,
+    "min": 0.5138037999471029,
+    "max": 1.0125763297080994,
+    "sum": 1145.1665121996687,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "blink-worker",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "cluster": "blink-production",
+    "service": "blink-worker",
+    "running": 1,
+    "allocation": {
+      "family": "blink-production-worker",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "blink-worker",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/blink-backend:1079b9a1fe6727b2aff00f1b21fc076aa85c5e89-worker"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 0.757327089514879,
+    "min": 0.5469682216644287,
+    "max": 3.010467290878296,
+    "sum": 1526.771412461996,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "blink-worker",
+    "metric": "MemoryUtilization",
+    "stat": "Average",
+    "cluster": "blink-production",
+    "service": "blink-worker",
+    "running": 1,
+    "allocation": {
+      "family": "blink-production-worker",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "blink-worker",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/blink-backend:1079b9a1fe6727b2aff00f1b21fc076aa85c5e89-worker"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 1.5041825920906557,
+    "min": 1.0546875,
+    "max": 1.69921875,
+    "sum": 3032.432105654762,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "blink-worker",
+    "metric": "MemoryUtilization",
+    "stat": "Maximum",
+    "cluster": "blink-production",
+    "service": "blink-worker",
+    "running": 1,
+    "allocation": {
+      "family": "blink-production-worker",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "blink-worker",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/blink-backend:1079b9a1fe6727b2aff00f1b21fc076aa85c5e89-worker"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 1.5611921037946428,
+    "min": 1.3671875,
+    "max": 1.7578125,
+    "sum": 3147.36328125,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "blink-server",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "cluster": "blink-production",
+    "service": "blink-server",
+    "running": 2,
+    "allocation": {
+      "family": "blink-production-server",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "blink-server",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/blink-backend:1079b9a1fe6727b2aff00f1b21fc076aa85c5e89-server"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 0.5798846036830289,
+    "min": 0.2814434051513672,
+    "max": 0.9055193781852722,
+    "sum": 1169.047361024986,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "blink-server",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "cluster": "blink-production",
+    "service": "blink-server",
+    "running": 2,
+    "allocation": {
+      "family": "blink-production-server",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "blink-server",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/blink-backend:1079b9a1fe6727b2aff00f1b21fc076aa85c5e89-server"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 0.8008567044541003,
+    "min": 0.42987602949142456,
+    "max": 2.605868101119995,
+    "sum": 1614.5271161794662,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "blink-server",
+    "metric": "MemoryUtilization",
+    "stat": "Average",
+    "cluster": "blink-production",
+    "service": "blink-server",
+    "running": 2,
+    "allocation": {
+      "family": "blink-production-server",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "blink-server",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/blink-backend:1079b9a1fe6727b2aff00f1b21fc076aa85c5e89-server"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 1.2112697114324718,
+    "min": 1.0179924242424243,
+    "max": 1.4583333333333333,
+    "sum": 2441.9197382478633,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "blink-server",
+    "metric": "MemoryUtilization",
+    "stat": "Maximum",
+    "cluster": "blink-production",
+    "service": "blink-server",
+    "running": 2,
+    "allocation": {
+      "family": "blink-production-server",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "blink-server",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/blink-backend:1079b9a1fe6727b2aff00f1b21fc076aa85c5e89-server"
+        }
+      ]
+    },
+    "count": 2016,
+    "status": "Complete",
+    "mean": 1.2568398127480158,
+    "min": 1.171875,
+    "max": 1.953125,
+    "sum": 2533.7890625,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ferro-hosted",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "cluster": "ferro-hosted",
+    "service": "ferro-hosted",
+    "running": 0,
+    "allocation": {
+      "family": "ferro-hosted",
+      "cpu": "512",
+      "memory": "1024",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "ferro-cloud",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/ferro-hosted@sha256:d877c6e98b0dd04eb56946cd44109e7e915757241f18274279519b787bd8e4d6"
+        }
+      ]
+    },
+    "count": 0,
+    "status": "Complete",
+    "mean": null,
+    "min": null,
+    "max": null,
+    "sum": null,
+    "first": null,
+    "last": null
+  },
+  {
+    "label": "ferro-hosted",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "cluster": "ferro-hosted",
+    "service": "ferro-hosted",
+    "running": 0,
+    "allocation": {
+      "family": "ferro-hosted",
+      "cpu": "512",
+      "memory": "1024",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "ferro-cloud",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/ferro-hosted@sha256:d877c6e98b0dd04eb56946cd44109e7e915757241f18274279519b787bd8e4d6"
+        }
+      ]
+    },
+    "count": 0,
+    "status": "Complete",
+    "mean": null,
+    "min": null,
+    "max": null,
+    "sum": null,
+    "first": null,
+    "last": null
+  },
+  {
+    "label": "ferro-hosted",
+    "metric": "MemoryUtilization",
+    "stat": "Average",
+    "cluster": "ferro-hosted",
+    "service": "ferro-hosted",
+    "running": 0,
+    "allocation": {
+      "family": "ferro-hosted",
+      "cpu": "512",
+      "memory": "1024",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "ferro-cloud",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/ferro-hosted@sha256:d877c6e98b0dd04eb56946cd44109e7e915757241f18274279519b787bd8e4d6"
+        }
+      ]
+    },
+    "count": 0,
+    "status": "Complete",
+    "mean": null,
+    "min": null,
+    "max": null,
+    "sum": null,
+    "first": null,
+    "last": null
+  },
+  {
+    "label": "ferro-hosted",
+    "metric": "MemoryUtilization",
+    "stat": "Maximum",
+    "cluster": "ferro-hosted",
+    "service": "ferro-hosted",
+    "running": 0,
+    "allocation": {
+      "family": "ferro-hosted",
+      "cpu": "512",
+      "memory": "1024",
+      "platform": {
+        "cpuArchitecture": "ARM64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "ferro-cloud",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/ferro-hosted@sha256:d877c6e98b0dd04eb56946cd44109e7e915757241f18274279519b787bd8e4d6"
+        }
+      ]
+    },
+    "count": 0,
+    "status": "Complete",
+    "mean": null,
+    "min": null,
+    "max": null,
+    "sum": null,
+    "first": null,
+    "last": null
+  },
+  {
+    "label": "ndungu-chat",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "cluster": "chat-c069e30",
+    "service": "ndungu-chat",
+    "running": 1,
+    "count": 2016,
+    "status": "Complete",
+    "mean": 0.038203340891970895,
+    "min": 0.021891046191255252,
+    "max": 0.0917138138708348,
+    "sum": 77.01793523821333,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ndungu-chat",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "cluster": "chat-c069e30",
+    "service": "ndungu-chat",
+    "running": 1,
+    "count": 2016,
+    "status": "Complete",
+    "mean": 0.1271132445782848,
+    "min": 0.033478744328022,
+    "max": 0.9049273133277892,
+    "sum": 256.26030106982216,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ndungu-chat",
+    "metric": "MemoryUtilization",
+    "stat": "Average",
+    "cluster": "chat-c069e30",
+    "service": "ndungu-chat",
+    "running": 1,
+    "count": 2016,
+    "status": "Complete",
+    "mean": 1.1718256623516499,
+    "min": 1.121238425925926,
+    "max": 1.171875,
+    "sum": 2362.400535300926,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  },
+  {
+    "label": "ndungu-chat",
+    "metric": "MemoryUtilization",
+    "stat": "Maximum",
+    "cluster": "chat-c069e30",
+    "service": "ndungu-chat",
+    "running": 1,
+    "count": 2016,
+    "status": "Complete",
+    "mean": 1.171875,
+    "min": 1.171875,
+    "max": 1.171875,
+    "sum": 2362.5,
+    "first": "2026-10-24T19:41:00-07:00",
+    "last": "2026-10-31T19:36:00-07:00"
+  }
+]

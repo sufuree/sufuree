@@ -1,0 +1,41 @@
+[
+  {
+    "id": "eni-0c9bd5de87e23fe07",
+    "type": "interface",
+    "description": "",
+    "status": "in-use",
+    "requester": null,
+    "instance": "i-0fa5c7a5647d56181",
+    "az": "us-east-1c",
+    "public": "100.51.70.78",
+    "addresses": [
+      "100.51.70.78"
+    ]
+  },
+  {
+    "id": "eni-06aa953379973c644",
+    "type": "interface",
+    "description": "",
+    "status": "in-use",
+    "requester": null,
+    "instance": "i-0f6175ead62e99690",
+    "az": "us-east-1c",
+    "public": "3.230.23.240",
+    "addresses": [
+      "3.230.23.240"
+    ]
+  },
+  {
+    "id": "eni-0e52e34af9a425bc0",
+    "type": "interface",
+    "description": "",
+    "status": "in-use",
+    "requester": null,
+    "instance": "i-071d2851432299d76",
+    "az": "us-east-1b",
+    "public": "13.218.238.185",
+    "addresses": [
+      "13.218.238.185"
+    ]
+  }
+]

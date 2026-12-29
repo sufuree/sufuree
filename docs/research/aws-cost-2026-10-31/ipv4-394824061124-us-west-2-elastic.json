@@ -1,0 +1,44 @@
+[
+  {
+    "ip": "32.186.242.177",
+    "allocation": "eipalloc-00a2a82cf0d8426f7",
+    "eni": "eni-0e0475307b7abf725",
+    "instance": "i-04478b25390caa7ca"
+  },
+  {
+    "ip": "34.209.105.239",
+    "allocation": "eipalloc-0fc09e6e1c6bde8ea",
+    "eni": "eni-0a36d07b689d51067",
+    "instance": null
+  },
+  {
+    "ip": "35.155.102.247",
+    "allocation": "eipalloc-0ddc9e8315d2eb5c2",
+    "eni": "eni-0992a083e6a41a165",
+    "instance": null
+  },
+  {
+    "ip": "44.225.234.156",
+    "allocation": "eipalloc-097d5bac94cde323d",
+    "eni": "eni-000b5edec6b80fd78",
+    "instance": null
+  },
+  {
+    "ip": "44.230.138.197",
+    "allocation": "eipalloc-0267fbe8e950852a7",
+    "eni": "eni-0cdfc9abd96407205",
+    "instance": null
+  },
+  {
+    "ip": "52.37.223.253",
+    "allocation": "eipalloc-05b6ccad79b6ffa59",
+    "eni": "eni-0c8a39e6bef36e333",
+    "instance": null
+  },
+  {
+    "ip": "54.200.97.10",
+    "allocation": "eipalloc-04b7c931af665261c",
+    "eni": "eni-0a3ef72a1105eeb39",
+    "instance": null
+  }
+]

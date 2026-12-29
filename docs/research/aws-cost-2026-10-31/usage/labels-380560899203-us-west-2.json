@@ -1,0 +1,50 @@
+{
+  "m0": {
+    "label": "bora-obs",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "instance": "i-084210490790de3d0",
+    "instance_type": "t4g.large",
+    "launch": "2026-10-17T07:56:46+00:00"
+  },
+  "m1": {
+    "label": "bora-obs",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "instance": "i-084210490790de3d0",
+    "instance_type": "t4g.large",
+    "launch": "2026-10-17T07:56:46+00:00"
+  },
+  "m2": {
+    "label": "bora-obs",
+    "metric": "CPUCreditBalance",
+    "stat": "Minimum",
+    "instance": "i-084210490790de3d0",
+    "instance_type": "t4g.large",
+    "launch": "2026-10-17T07:56:46+00:00"
+  },
+  "m3": {
+    "label": "bora-obs",
+    "metric": "CPUSurplusCreditsCharged",
+    "stat": "Sum",
+    "instance": "i-084210490790de3d0",
+    "instance_type": "t4g.large",
+    "launch": "2026-10-17T07:56:46+00:00"
+  },
+  "m4": {
+    "label": "bora-obs",
+    "metric": "NetworkIn",
+    "stat": "Sum",
+    "instance": "i-084210490790de3d0",
+    "instance_type": "t4g.large",
+    "launch": "2026-10-17T07:56:46+00:00"
+  },
+  "m5": {
+    "label": "bora-obs",
+    "metric": "NetworkOut",
+    "stat": "Sum",
+    "instance": "i-084210490790de3d0",
+    "instance_type": "t4g.large",
+    "launch": "2026-10-17T07:56:46+00:00"
+  }
+}

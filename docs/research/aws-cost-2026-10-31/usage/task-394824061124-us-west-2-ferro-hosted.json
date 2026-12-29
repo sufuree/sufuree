@@ -1,0 +1,18 @@
+{
+  "family": "ferro-hosted",
+  "cpu": "512",
+  "memory": "1024",
+  "platform": {
+    "cpuArchitecture": "ARM64",
+    "operatingSystemFamily": "LINUX"
+  },
+  "containers": [
+    {
+      "name": "ferro-cloud",
+      "cpu": 0,
+      "memory": null,
+      "memoryReservation": null,
+      "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/ferro-hosted@sha256:d877c6e98b0dd04eb56946cd44109e7e915757241f18274279519b787bd8e4d6"
+    }
+  ]
+}

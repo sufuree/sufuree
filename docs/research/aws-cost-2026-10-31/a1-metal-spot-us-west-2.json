@@ -1,0 +1,20 @@
+{
+  "SpotPriceHistory": [
+    {
+      "AvailabilityZone": "us-west-2c",
+      "AvailabilityZoneId": "usw2-az3",
+      "InstanceType": "a1.metal",
+      "ProductDescription": "Linux/UNIX",
+      "SpotPrice": "0.408000",
+      "Timestamp": "2026-11-01T01:00:00+00:00"
+    },
+    {
+      "AvailabilityZone": "us-west-2a",
+      "AvailabilityZoneId": "usw2-az2",
+      "InstanceType": "a1.metal",
+      "ProductDescription": "Linux/UNIX",
+      "SpotPrice": "0.408000",
+      "Timestamp": "2026-10-31T22:00:00+00:00"
+    }
+  ]
+}

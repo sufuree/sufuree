@@ -1,0 +1,18 @@
+[
+  {
+    "id": "gist-registry",
+    "class": "db.t4g.micro",
+    "status": "available",
+    "engine": "postgres",
+    "version": "16.13",
+    "storage": 20,
+    "multiAZ": false,
+    "backupDays": 7,
+    "tags": [
+      {
+        "Key": "Project",
+        "Value": "gist-registry"
+      }
+    ]
+  }
+]

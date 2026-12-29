@@ -1,0 +1,5 @@
+{
+  "clusterArns": [
+    "arn:aws:ecs:us-west-1:963910217757:cluster/sire-production"
+  ]
+}

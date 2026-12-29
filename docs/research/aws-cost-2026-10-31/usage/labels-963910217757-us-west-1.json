@@ -1,0 +1,210 @@
+{
+  "m0": {
+    "label": "sire-production-desk",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "cluster": "sire-production",
+    "service": "sire-production-desk",
+    "running": 1,
+    "allocation": {
+      "family": "sire-production-desk",
+      "cpu": "512",
+      "memory": "1024",
+      "platform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "desk",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "963910217757.dkr.ecr.us-west-1.amazonaws.com/sire-production-desk@sha256:43512fdb0d99f22a504610dd4338be448b16f44782b9161934cec874474ffd74"
+        }
+      ]
+    }
+  },
+  "m1": {
+    "label": "sire-production-desk",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "cluster": "sire-production",
+    "service": "sire-production-desk",
+    "running": 1,
+    "allocation": {
+      "family": "sire-production-desk",
+      "cpu": "512",
+      "memory": "1024",
+      "platform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "desk",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "963910217757.dkr.ecr.us-west-1.amazonaws.com/sire-production-desk@sha256:43512fdb0d99f22a504610dd4338be448b16f44782b9161934cec874474ffd74"
+        }
+      ]
+    }
+  },
+  "m2": {
+    "label": "sire-production-desk",
+    "metric": "MemoryUtilization",
+    "stat": "Average",
+    "cluster": "sire-production",
+    "service": "sire-production-desk",
+    "running": 1,
+    "allocation": {
+      "family": "sire-production-desk",
+      "cpu": "512",
+      "memory": "1024",
+      "platform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "desk",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "963910217757.dkr.ecr.us-west-1.amazonaws.com/sire-production-desk@sha256:43512fdb0d99f22a504610dd4338be448b16f44782b9161934cec874474ffd74"
+        }
+      ]
+    }
+  },
+  "m3": {
+    "label": "sire-production-desk",
+    "metric": "MemoryUtilization",
+    "stat": "Maximum",
+    "cluster": "sire-production",
+    "service": "sire-production-desk",
+    "running": 1,
+    "allocation": {
+      "family": "sire-production-desk",
+      "cpu": "512",
+      "memory": "1024",
+      "platform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "desk",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "963910217757.dkr.ecr.us-west-1.amazonaws.com/sire-production-desk@sha256:43512fdb0d99f22a504610dd4338be448b16f44782b9161934cec874474ffd74"
+        }
+      ]
+    }
+  },
+  "m4": {
+    "label": "sire-production-api",
+    "metric": "CPUUtilization",
+    "stat": "Average",
+    "cluster": "sire-production",
+    "service": "sire-production-api",
+    "running": 1,
+    "allocation": {
+      "family": "sire-production-api",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "api",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "963910217757.dkr.ecr.us-west-1.amazonaws.com/sire-production-api@sha256:ae8f0c0375d14070af891f6f07f4de9e6539e0898b4b672b624878fd327f8795"
+        }
+      ]
+    }
+  },
+  "m5": {
+    "label": "sire-production-api",
+    "metric": "CPUUtilization",
+    "stat": "Maximum",
+    "cluster": "sire-production",
+    "service": "sire-production-api",
+    "running": 1,
+    "allocation": {
+      "family": "sire-production-api",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "api",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "963910217757.dkr.ecr.us-west-1.amazonaws.com/sire-production-api@sha256:ae8f0c0375d14070af891f6f07f4de9e6539e0898b4b672b624878fd327f8795"
+        }
+      ]
+    }
+  },
+  "m6": {
+    "label": "sire-production-api",
+    "metric": "MemoryUtilization",
+    "stat": "Average",
+    "cluster": "sire-production",
+    "service": "sire-production-api",
+    "running": 1,
+    "allocation": {
+      "family": "sire-production-api",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "api",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "963910217757.dkr.ecr.us-west-1.amazonaws.com/sire-production-api@sha256:ae8f0c0375d14070af891f6f07f4de9e6539e0898b4b672b624878fd327f8795"
+        }
+      ]
+    }
+  },
+  "m7": {
+    "label": "sire-production-api",
+    "metric": "MemoryUtilization",
+    "stat": "Maximum",
+    "cluster": "sire-production",
+    "service": "sire-production-api",
+    "running": 1,
+    "allocation": {
+      "family": "sire-production-api",
+      "cpu": "256",
+      "memory": "512",
+      "platform": {
+        "cpuArchitecture": "X86_64",
+        "operatingSystemFamily": "LINUX"
+      },
+      "containers": [
+        {
+          "name": "api",
+          "cpu": 0,
+          "memory": null,
+          "memoryReservation": null,
+          "image": "963910217757.dkr.ecr.us-west-1.amazonaws.com/sire-production-api@sha256:ae8f0c0375d14070af891f6f07f4de9e6539e0898b4b672b624878fd327f8795"
+        }
+      ]
+    }
+  }
+}

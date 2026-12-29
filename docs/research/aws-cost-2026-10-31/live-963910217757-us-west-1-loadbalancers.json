@@ -1,0 +1,8 @@
+[
+  {
+    "name": "sire-production",
+    "type": "application",
+    "state": "active",
+    "scheme": "internet-facing"
+  }
+]

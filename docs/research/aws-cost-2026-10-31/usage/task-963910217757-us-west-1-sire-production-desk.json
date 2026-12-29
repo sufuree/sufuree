@@ -1,0 +1,18 @@
+{
+  "family": "sire-production-desk",
+  "cpu": "512",
+  "memory": "1024",
+  "platform": {
+    "cpuArchitecture": "X86_64",
+    "operatingSystemFamily": "LINUX"
+  },
+  "containers": [
+    {
+      "name": "desk",
+      "cpu": 0,
+      "memory": null,
+      "memoryReservation": null,
+      "image": "963910217757.dkr.ecr.us-west-1.amazonaws.com/sire-production-desk@sha256:43512fdb0d99f22a504610dd4338be448b16f44782b9161934cec874474ffd74"
+    }
+  ]
+}

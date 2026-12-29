@@ -1,0 +1,90 @@
+[
+  {
+    "id": "vol-0f530c57772ed2dfb",
+    "size": 20,
+    "state": "available",
+    "type": "gp3",
+    "encrypted": false,
+    "tags": [
+      {
+        "Key": "Name",
+        "Value": "postiz-data"
+      },
+      {
+        "Key": "Project",
+        "Value": "postiz"
+      },
+      {
+        "Key": "Backup",
+        "Value": "postiz-data"
+      },
+      {
+        "Key": "Stack",
+        "Value": "postiz"
+      }
+    ],
+    "attachments": []
+  },
+  {
+    "id": "vol-026107fc12d480282",
+    "size": 20,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": [
+      {
+        "Key": "ZatiPurpose",
+        "Value": "sites-shell"
+      }
+    ],
+    "attachments": [
+      "i-071d2851432299d76"
+    ]
+  },
+  {
+    "id": "vol-05ce7b4b7c4169045",
+    "size": 16,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": null,
+    "attachments": [
+      "i-0fa5c7a5647d56181"
+    ]
+  },
+  {
+    "id": "vol-038dd66b80399626f",
+    "size": 8,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": null,
+    "attachments": [
+      "i-0f6175ead62e99690"
+    ]
+  },
+  {
+    "id": "vol-00eae394a8b618076",
+    "size": 16,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": [
+      {
+        "Key": "Application",
+        "Value": "zati-amos-pilot"
+      },
+      {
+        "Key": "Owner",
+        "Value": "zati.run"
+      },
+      {
+        "Key": "Purpose",
+        "Value": "identity-qualification"
+      }
+    ],
+    "attachments": [
+      "i-0f6175ead62e99690"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "captured_at": "2026-11-01T03:19:12.864164+00:00",
+  "spark_head": "4f4bca6812e032e3d360c5d7998851c3a65ecd02",
+  "source": {
+    "cmd/spark/main.go": "43b067347a40706c059a170f0e68bfd8c733fe066d4789fc27329c5ff33b9ca3",
+    "internal/state/store.go": "f783a35b55bea09433ddd7f22e34de54d9531f1e821e03f8aaf4785c46b34678",
+    "internal/state/ondemand.go": "eafa231feb0a07136a4ed5cf7b9443e49b11e015d9762b32cb97ea0570ee7f37",
+    "internal/reconciler/reconciler.go": "6528a2f5c303a2944925fc83ec1918605fc6e10bd15a88194311160a39b2f8eb",
+    "internal/reconciler/ondemand.go": "9fc255789379bc0b07d21050f0e8487527530b35f6ca8086eb9b1a66806a1d9a",
+    "internal/gateway/tcp.go": "10b1f9040c951ea5961257ad3b48eee0317a50eaf514164b1199081d9f89d57d",
+    "internal/api/gateway.go": "e48e7be43ac8ddcee8c864a86f4a2276d1afbada2da2d554d467be174cc05625"
+  },
+  "scope": "Local source review only; no tests or live DGX calls. Existing modified and untracked Spark files preserved."
+}

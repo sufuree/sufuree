@@ -1,0 +1,5 @@
+{
+  "clusterArns": [
+    "arn:aws:ecs:us-west-1:788292453590:cluster/gha-fargate-runners"
+  ]
+}

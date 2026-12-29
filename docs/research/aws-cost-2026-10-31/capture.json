@@ -1,0 +1,6 @@
+{
+  "captured_at": "2026-11-01T02:02:20.492561+00:00",
+  "payer_profile": "blink-production",
+  "baseline": "2026-10-24 inclusive to 2026-10-31 exclusive",
+  "note": "October 31 omitted from baseline because Cost Explorer is lagged and day is only recently complete. All records remain estimated."
+}

@@ -1,0 +1,253 @@
+[
+  {
+    "id": "vol-018685664a3aba50d",
+    "size": 5,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": [
+      {
+        "Key": "ebs.csi.aws.com/cluster-name",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pvc/name",
+        "Value": "bora-stack-grafana"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pv/name",
+        "Value": "pvc-99a1e2ae-a53c-48fb-b825-36bcd7cf3af2"
+      },
+      {
+        "Key": "Name",
+        "Value": "bora-obs-dynamic-pvc-99a1e2ae-a53c-48fb-b825-36bcd7cf3af2"
+      },
+      {
+        "Key": "ebs.csi.aws.com/cluster",
+        "Value": "true"
+      },
+      {
+        "Key": "kubernetes.io/cluster/bora-obs",
+        "Value": "owned"
+      },
+      {
+        "Key": "CSIVolumeName",
+        "Value": "pvc-99a1e2ae-a53c-48fb-b825-36bcd7cf3af2"
+      },
+      {
+        "Key": "KubernetesCluster",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pvc/namespace",
+        "Value": "observability"
+      }
+    ],
+    "attachments": [
+      "i-084210490790de3d0"
+    ]
+  },
+  {
+    "id": "vol-06fd8ce022ca28cda",
+    "size": 100,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": false,
+    "tags": null,
+    "attachments": [
+      "i-084210490790de3d0"
+    ]
+  },
+  {
+    "id": "vol-03cb3d1da58fa631e",
+    "size": 50,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": [
+      {
+        "Key": "CSIVolumeName",
+        "Value": "pvc-45334d01-0b05-4009-8737-59033467ce67"
+      },
+      {
+        "Key": "Name",
+        "Value": "bora-obs-dynamic-pvc-45334d01-0b05-4009-8737-59033467ce67"
+      },
+      {
+        "Key": "ebs.csi.aws.com/cluster-name",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pv/name",
+        "Value": "pvc-45334d01-0b05-4009-8737-59033467ce67"
+      },
+      {
+        "Key": "ebs.csi.aws.com/cluster",
+        "Value": "true"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pvc/name",
+        "Value": "prometheus-bora-prometheus-db-prometheus-bora-prometheus-0"
+      },
+      {
+        "Key": "kubernetes.io/cluster/bora-obs",
+        "Value": "owned"
+      },
+      {
+        "Key": "KubernetesCluster",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pvc/namespace",
+        "Value": "observability"
+      }
+    ],
+    "attachments": [
+      "i-084210490790de3d0"
+    ]
+  },
+  {
+    "id": "vol-06d81fe7435004527",
+    "size": 5,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": [
+      {
+        "Key": "KubernetesCluster",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pv/name",
+        "Value": "pvc-82d6fe2e-6b5d-49fc-92d9-0513a6cdad2b"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pvc/namespace",
+        "Value": "observability"
+      },
+      {
+        "Key": "ebs.csi.aws.com/cluster",
+        "Value": "true"
+      },
+      {
+        "Key": "kubernetes.io/cluster/bora-obs",
+        "Value": "owned"
+      },
+      {
+        "Key": "Name",
+        "Value": "bora-obs-dynamic-pvc-82d6fe2e-6b5d-49fc-92d9-0513a6cdad2b"
+      },
+      {
+        "Key": "ebs.csi.aws.com/cluster-name",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "CSIVolumeName",
+        "Value": "pvc-82d6fe2e-6b5d-49fc-92d9-0513a6cdad2b"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pvc/name",
+        "Value": "alertmanager-bora-alertmanager-db-alertmanager-bora-alertmanager-0"
+      }
+    ],
+    "attachments": [
+      "i-084210490790de3d0"
+    ]
+  },
+  {
+    "id": "vol-0e7f4f8e1e8b6d31c",
+    "size": 20,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": [
+      {
+        "Key": "kubernetes.io/created-for/pvc/namespace",
+        "Value": "observability"
+      },
+      {
+        "Key": "CSIVolumeName",
+        "Value": "pvc-7fbc18c5-ae04-47ba-9fce-7d9cd23857c1"
+      },
+      {
+        "Key": "KubernetesCluster",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "ebs.csi.aws.com/cluster",
+        "Value": "true"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pvc/name",
+        "Value": "storage-bora-tempo-0"
+      },
+      {
+        "Key": "kubernetes.io/cluster/bora-obs",
+        "Value": "owned"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pv/name",
+        "Value": "pvc-7fbc18c5-ae04-47ba-9fce-7d9cd23857c1"
+      },
+      {
+        "Key": "ebs.csi.aws.com/cluster-name",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "Name",
+        "Value": "bora-obs-dynamic-pvc-7fbc18c5-ae04-47ba-9fce-7d9cd23857c1"
+      }
+    ],
+    "attachments": [
+      "i-084210490790de3d0"
+    ]
+  },
+  {
+    "id": "vol-05eac74845844e2e7",
+    "size": 50,
+    "state": "in-use",
+    "type": "gp3",
+    "encrypted": true,
+    "tags": [
+      {
+        "Key": "Name",
+        "Value": "bora-obs-dynamic-pvc-fc69028b-043d-428f-9d17-6bd177f643f6"
+      },
+      {
+        "Key": "kubernetes.io/cluster/bora-obs",
+        "Value": "owned"
+      },
+      {
+        "Key": "CSIVolumeName",
+        "Value": "pvc-fc69028b-043d-428f-9d17-6bd177f643f6"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pv/name",
+        "Value": "pvc-fc69028b-043d-428f-9d17-6bd177f643f6"
+      },
+      {
+        "Key": "ebs.csi.aws.com/cluster-name",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "ebs.csi.aws.com/cluster",
+        "Value": "true"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pvc/namespace",
+        "Value": "observability"
+      },
+      {
+        "Key": "KubernetesCluster",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "kubernetes.io/created-for/pvc/name",
+        "Value": "storage-bora-loki-0"
+      }
+    ],
+    "attachments": [
+      "i-084210490790de3d0"
+    ]
+  }
+]

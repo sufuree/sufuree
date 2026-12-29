@@ -1,0 +1,6 @@
+{
+  "start": "2026-10-25T02:41:00+00:00",
+  "end": "2026-11-01T02:41:00+00:00",
+  "period_seconds": 300,
+  "scope": "Current EC2 instance IDs and ECS services from this session metadata; host CPU is not process-level attribution. Historical replaced IDs are not included. LaunchTime may be latest start; actual sample coverage is reported per metric."
+}

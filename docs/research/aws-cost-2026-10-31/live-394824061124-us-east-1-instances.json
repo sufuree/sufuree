@@ -1,0 +1,68 @@
+[
+  {
+    "id": "i-0fa5c7a5647d56181",
+    "type": "t4g.small",
+    "state": "running",
+    "launch": "2026-10-29T20:14:55+00:00",
+    "tags": [
+      {
+        "Key": "Name",
+        "Value": "zati-cloud-qualification"
+      },
+      {
+        "Key": "ZatiPurpose",
+        "Value": "qualification-only"
+      },
+      {
+        "Key": "ZatiCandidate",
+        "Value": "6c34cd64810bece5444a3b6ee5f657c8b5b03f9d3da4044f8583c062baa942c2"
+      }
+    ],
+    "volumes": [
+      "vol-05ce7b4b7c4169045"
+    ]
+  },
+  {
+    "id": "i-0f6175ead62e99690",
+    "type": "t4g.small",
+    "state": "running",
+    "launch": "2026-10-20T22:44:41+00:00",
+    "tags": [
+      {
+        "Key": "Purpose",
+        "Value": "identity-qualification"
+      },
+      {
+        "Key": "Application",
+        "Value": "zati-amos-pilot"
+      },
+      {
+        "Key": "Owner",
+        "Value": "zati.run"
+      }
+    ],
+    "volumes": [
+      "vol-038dd66b80399626f",
+      "vol-00eae394a8b618076"
+    ]
+  },
+  {
+    "id": "i-071d2851432299d76",
+    "type": "t4g.small",
+    "state": "running",
+    "launch": "2026-10-20T05:42:47+00:00",
+    "tags": [
+      {
+        "Key": "ZatiPurpose",
+        "Value": "sites-shell"
+      },
+      {
+        "Key": "Name",
+        "Value": "zati-sites"
+      }
+    ],
+    "volumes": [
+      "vol-026107fc12d480282"
+    ]
+  }
+]

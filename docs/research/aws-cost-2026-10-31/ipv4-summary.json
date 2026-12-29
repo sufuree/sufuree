@@ -1,0 +1,15 @@
+{
+  "live_address_count": 28,
+  "by_type": {
+    "EC2": 10,
+    "Load balancer": 12,
+    "ECS task": 5,
+    "NAT gateway": 1
+  },
+  "seven_day_address_hours": 4708.684728,
+  "seven_day_cost": 23.543423639999997,
+  "seven_day_idle_cost": 0.00185697,
+  "thirty_day_equivalent": 100.90038702857142,
+  "static_28_address_cost": 100.80000000000001,
+  "note": "ENI associations deduplicated by address; EIP list independently checked for extra unattached addresses. Historical usage slightly exceeds the live count due to turnover."
+}

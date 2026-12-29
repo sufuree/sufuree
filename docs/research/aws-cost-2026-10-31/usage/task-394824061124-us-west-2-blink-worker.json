@@ -1,0 +1,18 @@
+{
+  "family": "blink-production-worker",
+  "cpu": "256",
+  "memory": "512",
+  "platform": {
+    "cpuArchitecture": "ARM64",
+    "operatingSystemFamily": "LINUX"
+  },
+  "containers": [
+    {
+      "name": "blink-worker",
+      "cpu": 0,
+      "memory": null,
+      "memoryReservation": null,
+      "image": "394824061124.dkr.ecr.us-west-2.amazonaws.com/blink-backend:1079b9a1fe6727b2aff00f1b21fc076aa85c5e89-worker"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "i-084210490790de3d0",
+    "type": "t4g.large",
+    "state": "running",
+    "launch": "2026-10-17T07:56:46+00:00",
+    "tags": [
+      {
+        "Key": "k8s.io/cluster-autoscaler/bora-obs",
+        "Value": "owned"
+      },
+      {
+        "Key": "aws:ec2:fleet-id",
+        "Value": "fleet-9ab68aac-d3ad-eebc-0498-2fa88504580b"
+      },
+      {
+        "Key": "eks:cluster-name",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "k8s.io/cluster-autoscaler/enabled",
+        "Value": "true"
+      },
+      {
+        "Key": "aws:autoscaling:groupName",
+        "Value": "eks-bora-obs-ng-3bb5e86-b2d0a46e-1769-8f36-9d19-1f9f24da965f"
+      },
+      {
+        "Key": "aws:ec2launchtemplate:version",
+        "Value": "1"
+      },
+      {
+        "Key": "eks:nodegroup-name",
+        "Value": "bora-obs-ng-3bb5e86"
+      },
+      {
+        "Key": "aws:ec2launchtemplate:id",
+        "Value": "lt-0bc3a1871f3f0b002"
+      },
+      {
+        "Key": "aws:eks:cluster-name",
+        "Value": "bora-obs"
+      },
+      {
+        "Key": "kubernetes.io/cluster/bora-obs",
+        "Value": "owned"
+      }
+    ],
+    "volumes": [
+      "vol-06fd8ce022ca28cda",
+      "vol-05eac74845844e2e7",
+      "vol-0e7f4f8e1e8b6d31c",
+      "vol-018685664a3aba50d",
+      "vol-03cb3d1da58fa631e",
+      "vol-06d81fe7435004527"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sire-production",
+    "class": "db.t4g.micro",
+    "status": "available",
+    "engine": "postgres",
+    "version": "17.9",
+    "storage": 20,
+    "multiAZ": false,
+    "backupDays": 7,
+    "tags": [
+      {
+        "Key": "ajent-capability",
+        "Value": "infrastructure.private-database"
+      }
+    ]
+  }
+]

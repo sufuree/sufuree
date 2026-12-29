@@ -1,0 +1,9 @@
+{
+  "clusterArns": [
+    "arn:aws:ecs:us-west-2:394824061124:cluster/ferro-hosted",
+    "arn:aws:ecs:us-west-2:394824061124:cluster/blink-production",
+    "arn:aws:ecs:us-west-2:394824061124:cluster/chat-c069e30",
+    "arn:aws:ecs:us-west-2:394824061124:cluster/ajent-release",
+    "arn:aws:ecs:us-west-2:394824061124:cluster/fundi-service-Cluster-OmnlRsJZ4p34"
+  ]
+}
